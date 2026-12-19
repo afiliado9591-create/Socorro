@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caça-Vazamentos e Desentupidora 24h | Atendimento Rápido</title>
+  <meta name="description" content="Atendimento 24h para caça-vazamentos, desentupimento de pias, ralos e vasos. Orçamento rápido pelo WhatsApp.">
+  <style>
+    :root {
+      --primary: #0b2545;
+      --accent: #25d366;
+      --accent-dark: #1ebe5d;
+      --alert: #d90429;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 84px; /* Espaço para o botão flutuante no celular */
+    }
+
+    .topbar {
+      background: var(--alert);
+      color: #fff;
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 8px 12px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero {
+      background: linear-gradient(160deg, var(--primary) 0%, #134074 100%);
+      color: #fff;
+      padding: 36px 20px 42px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: #e5e7eb;
+      margin-bottom: 24px;
+    }
+
+    .btn-wpp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 380px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.08rem;
+      font-weight: 800;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-wpp:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+
+    .sub-cta {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+
+    section {
+      padding: 28px 0;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 580px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      h1 {
+        font-size: 2.3rem;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .trust-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      border-left: 5px solid var(--accent);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .trust-list {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .trust-list li {
+      padding: 6px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Botão flutuante fixo no rodapé */
+    .floating-wpp {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      max-width: 440px;
+      margin: 0 auto;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      text-align: center;
+      padding: 14px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    PLANTÃO 24 HORAS • ATENDIMENTO RÁPIDO EM SÃO PAULO E REGIÃO
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="badge">Emergência Hidráulica e Desentupimento</div>
+      <h1>Vazamento ou Entupimento? Resolvemos Agora.</h1>
+      <p>Localização de vazamentos ocultos sem quebra-quebra e desentupimento de pias, ralos, vasos e esgoto com agilidade e garantia.</p>
+      
+      <a class="btn-wpp" href="https://wa.me/5511949885063?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20urgente%20para%20vazamento%20ou%20desentupimento." target="_blank" rel="noopener">
+        Chamar no WhatsApp Agora
+      </a>
+      <span class="sub-cta">Telefone / WhatsApp: (11) 94988-5063</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Principais Serviços</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Caça-Vazamentos Ocultos</h3>
+          <p>Identificação precisa de vazamentos em pisos, paredes e tubulações para evitar conta alta e infiltração.</p>
+        </div>
+        <div class="card">
+          <h3>Desentupimento de Pias e Ralos</h3>
+          <p>Remoção rápida de gordura e resíduos em cozinhas, banheiros e áreas de serviço sem danificar os canos.</p>
+        </div>
+        <div class="card">
+          <h3>Vasos Sanitários e Esgoto</h3>
+          <p>Atendimento imediato para retorno de esgoto, entupimento de vasos e caixas de gordura.</p>
+        </div>
+        <div class="card">
+          <h3>Residências e Comércios</h3>
+          <p>Equipes preparadas para atendimento em casas, apartamentos, condomínios, lojas e restaurantes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="trust-box">
+        <h2>Por que chamar pelo WhatsApp?</h2>
+        <ul class="trust-list">
+          <li>✔ Orçamento rápido e sem enrolação</li>
+          <li>✔ Atendimento direto com quem resolve</li>
+          <li>✔ Preço combinado antes de iniciar o serviço</li>
+          <li>✔ Plantão todos os dias, inclusive feriados</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Atendimento 24h • Caça-Vazamentos &amp; Desentupidora</strong></p>
+    <p>WhatsApp: (11) 94988-5063</p>
+  </footer>
+
+  <a class="floating-wpp" href="https://wa.me/5511949885063?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20vazamento%20ou%20desentupimento." target="_blank" rel="noopener">
+    WhatsApp 24h: (11) 94988-5063
+  </a>
+
+</body>
+</html>
